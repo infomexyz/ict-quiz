@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b1020">
+<title>ওয়েব ডিজাইন পরিচিতি এবং HTML | ICT প্রশ্নব্যাংক</title>
+<meta name="description" content="কল্লোল স্যারের ICT ক্লাসের অধ্যায়: ওয়েব ডিজাইন পরিচিতি এবং HTML — MCQ, সংক্ষিপ্ত ও অনুধাবনমূলক প্রশ্ন।">
+<meta property="og:title" content="ওয়েব ডিজাইন পরিচিতি এবং HTML | ICT প্রশ্নব্যাংক">
+<meta property="og:description" content="কল্লোল স্যারের ICT ক্লাসের প্রশ্নব্যাংক — MCQ, সংক্ষিপ্ত ও অনুধাবনমূলক প্রশ্ন।">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23818cf8'/%3E%3Ctext x='50' y='68' font-size='50' text-anchor='middle' fill='white'%3E✓%3C/text%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Bengali:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b1020;--s:#131a33;--l:#2a3566;--ink:#f3f1ea;--mut:#9aa6d6;--a:#5eead4;--b:#818cf8;--ok:#34d399;--bad:#fb7185}
+*{box-sizing:border-box;margin:0}html{overflow-x:hidden;-webkit-text-size-adjust:100%;text-size-adjust:100%}body{overflow-x:hidden}button,input{touch-action:manipulation}button{-webkit-tap-highlight-color:transparent}
+body{background:radial-gradient(900px 500px at 15% -10%,#1d2760,transparent),var(--bg);color:var(--ink);font:17px/1.85 "Times New Roman","Noto Serif Bengali",serif;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;padding-top:env(safe-area-inset-top)}
+header,main,footer,.credits{width:100%;max-width:760px;margin-left:auto;margin-right:auto;padding-left:16px;padding-right:16px}
+header{padding-top:14px}
+h1{font-size:19px;font-weight:700;line-height:1.5}h1 small{margin-top:3px}.jump{display:flex;align-items:center;gap:7px;margin:10px 0 2px}.jump label{font-size:13px;color:var(--mut);white-space:nowrap}.jump input{min-width:0;width:76px;flex:1;background:#0f1530;color:var(--ink);border:1px solid var(--l);border-radius:10px;padding:9px 10px;font:600 15px "Times New Roman","Noto Serif Bengali",serif;outline:none}.jump input:focus{border-color:var(--a)}.jump button{background:var(--l);color:var(--ink);border:0;border-radius:10px;padding:9px 14px;min-height:40px;font:600 14px "Times New Roman","Noto Serif Bengali",serif;cursor:pointer}.credits{width:100%;max-width:760px;margin:0 auto;text-align:center;padding:16px 14px calc(22px + env(safe-area-inset-bottom));color:var(--mut);line-height:1.55;border-top:1px solid rgba(154,166,214,.14)}.teacher-credit{font-size:14px;font-weight:600;color:#d8def7}.creator-credit{margin-top:3px;font-size:11px;color:#8995c2}.creator-credit strong{color:#c5ccef;font-weight:600}@media(max-width:480px){body{font-size:16px}header,main,footer{padding-left:13px;padding-right:13px}header{padding-top:12px}main{padding-top:14px;padding-bottom:14px}.card{padding:17px 14px;border-radius:16px}h2{font-size:19px;line-height:1.55}.opt{font-size:16px;padding:11px 12px;min-height:48px}.tabs button{font-size:13px;padding:8px 3px}.nav{min-height:46px;font-size:14px}.ct{font-size:13px;min-width:60px}.credits{padding-top:20px}}@media(max-width:360px){.tabs{gap:4px}.tabs button{font-size:12px}.card{padding:15px 12px}.jump label{max-width:92px;white-space:normal;line-height:1.25}.jump input{width:58px}.nav{font-size:13px}}
+h1 small{display:block;color:var(--mut);font-weight:500;font-size:13px}
+.tabs{display:flex;gap:6px;margin:12px 0 10px}
+.tabs button{flex:1;font:600 14px "Times New Roman","Noto Serif Bengali",serif;color:var(--mut);background:var(--s);border:1px solid var(--l);border-radius:11px;padding:9px 4px;min-height:42px;cursor:pointer}
+.tabs button.on{color:#07101f;background:linear-gradient(120deg,var(--a),var(--b));border-color:transparent}
+.bar{height:4px;background:var(--s);border-radius:9px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--a),var(--b));transition:width .3s}
+main{flex:1;padding-top:18px;padding-bottom:18px}
+.card{background:var(--s);border:1px solid var(--l);border-radius:18px;padding:20px 18px;box-shadow:0 14px 40px rgba(0,0,0,.35);animation:in .25s ease}
+@keyframes in{from{opacity:0;transform:translateX(14px)}}
+.tag{font-size:12.5px;font-weight:600;color:var(--a);letter-spacing:.3px;margin-bottom:6px}
+h2{font-size:20px;font-weight:600;line-height:1.6;margin-bottom:16px}
+.opts{display:grid;gap:10px}
+.opt{display:flex;gap:12px;align-items:center;text-align:left;font:500 16.5px/1.6 "Times New Roman","Noto Serif Bengali",serif;color:var(--ink);background:#0f1530;border:1.5px solid var(--l);border-radius:13px;padding:12px 14px;min-height:50px;cursor:pointer;width:100%}
+.opt b{flex:0 0 28px;height:28px;border-radius:8px;display:grid;place-items:center;background:var(--l);font-size:14px}
+.opt.ok{border-color:var(--ok);background:rgba(52,211,153,.12)}.opt.ok b{background:var(--ok);color:#042;}
+.opt.bad{border-color:var(--bad);background:rgba(251,113,133,.12)}.opt.bad b{background:var(--bad);color:#300}
+.opt:disabled{cursor:default}.opt:not(:disabled):hover{border-color:var(--b);background:#141c3d}
+.fb{margin-top:14px;font-weight:600;font-size:15px}
+.rv{font:700 15px "Times New Roman","Noto Serif Bengali",serif;color:#07101f;background:linear-gradient(120deg,var(--a),var(--b));border:0;border-radius:12px;padding:11px 18px;min-height:46px;cursor:pointer}
+.ans{margin-top:16px;padding:14px 16px;border-left:4px solid var(--ok);background:rgba(52,211,153,.08);border-radius:0 12px 12px 0;white-space:pre-wrap;font-size:16.5px}
+.score{text-align:center;padding:8px 0}
+.score big{display:block;font-size:56px;font-weight:700;line-height:1.2;background:linear-gradient(120deg,var(--a),var(--b));-webkit-background-clip:text;background-clip:text;color:transparent}
+footer{display:flex;align-items:center;gap:8px;padding-top:10px;padding-bottom:calc(12px + env(safe-area-inset-bottom));position:sticky;bottom:0;background:linear-gradient(transparent,var(--bg) 35%);z-index:5}
+.nav{flex:1;font:700 15px "Times New Roman","Noto Serif Bengali",serif;color:var(--ink);background:var(--s);border:1px solid var(--l);border-radius:12px;min-height:48px;cursor:pointer}
+.nav:disabled{opacity:.35;cursor:default}
+.ct{cursor:pointer;text-decoration:underline dotted;text-underline-offset:4px;flex:0 0 auto;color:var(--mut);font-size:14px;min-width:70px;text-align:center}
+button:focus-visible,input:focus-visible{outline:2px solid var(--a);outline-offset:2px}@media(max-width:380px){.jump{gap:5px}.jump label{font-size:12px}.jump button{padding:8px 10px}}
+</style>
+</head>
+<body>
+<header>
+  <h1>ওয়েব ডিজাইন পরিচিতি এবং HTML<small>ICT · MCQ · সংক্ষিপ্ত · অনুধাবনমূলক</small></h1>
+  <div class="tabs" id="tabs"></div>
+  <div class="bar"><i id="pr"></i></div>  <div class="jump"><label for="jumpNo">সরাসরি প্রশ্নে যাও</label><input id="jumpNo" type="number" min="1" step="1" inputmode="numeric" placeholder="নম্বর" autocomplete="off"><button id="jumpBtn" type="button">যাও</button></div>
+</header>
+<main id="v" aria-live="polite"></main>
+<footer>
+  <button class="nav" id="pv">← আগে</button>
+  <span class="ct" id="ct" title="ট্যাপ করে নম্বরে যাও"></span>
+  <button class="nav" id="nx">পরে →</button>
+</footer>
+<section class="credits" id="credits" aria-label="ক্লাস ও নির্মাতার পরিচিতি">
+  <div class="teacher-credit">কল্লোল স্যারের ICT ক্লাস</div>
+  <div class="creator-credit">Created by <strong>Hussain Islam</strong></div>
+</section>
+<script>
+/* ===== ডেটা: MCQ = [প্রশ্ন, [ক,খ,গ,ঘ], সঠিক উত্তরের ক্রম(০=ক)] ===== */
+var M=[
+["HTML এর পূর্ণরূপ কী?",["Hyper Text Markup Language","High Text Markup Language","Hyper Text Makeup Language","Hyper Transfer Markup Language"],0],
+["HTML আবিষ্কার করেন কে?",["বিল গেটস","টিম বার্নার্স লি","মার্ক জুকারবার্গ","চার্লস ব্যাবেজ"],1],
+["HTML কোন ধরনের ভাষা?",["প্রোগ্রামিং ভাষা","মার্কআপ ভাষা","মেশিন ভাষা","অ্যাসেম্বলি ভাষা"],1],
+["HTML ফাইলের এক্সটেনশন কোনটি?",[".doc",".html",".exe",".txt"],1],
+["HTML ডকুমেন্টের প্রথম ট্যাগ কোনটি?",["<head>","<body>","<html>","<title>"],2],
+["HTML ডকুমেন্টের শেষ ট্যাগ কোনটি?",["<html>","</html>","</body>","</head>"],1],
+["কোনটি কন্টেইনার ট্যাগ?",["<br>","<img>","<b>","<hr>"],2],
+["কোনটি এম্পটি ট্যাগ?",["<b>","<i>","<br>","<p>"],2],
+["ট্যাগ কাকে বলে?",["< > এর ভেতরের নির্দেশ","লেখা","ছবি","লিংক"],0],
+["অ্যাট্রিবিউট কাকে বলে?",["ট্যাগের ভেতরের অতিরিক্ত তথ্য","ট্যাগের নাম","লেখা","ছবি"],0],
+["<head> ট্যাগের কাজ কী?",["পেজের মূল লেখা রাখা","টাইটেল ও তথ্য রাখা","ছবি রাখা","লিংক রাখা"],1],
+["<body> ট্যাগের কাজ কী?",["যা দেখা যায় সব রাখা","টাইটেল রাখা","কিছুই না","হেডিং রাখা"],0],
+["<title> ট্যাগ কোথায় থাকে?",["<body> তে","<head> এ","<html> এর বাইরে","<p> তে"],1],
+["হেডিং ট্যাগ কয়টি?",["৪টি","৫টি","৬টি","৭টি"],2],
+["সবচেয়ে বড় হেডিং ট্যাগ কোনটি?",["<h6>","<h1>","<h3>","<h2>"],1],
+["সবচেয়ে ছোট হেডিং ট্যাগ কোনটি?",["<h1>","<h2>","<h5>","<h6>"],3],
+["প্যারাগ্রাফ তৈরির ট্যাগ কোনটি?",["<br>","<p>","<hr>","<pre>"],1],
+["নতুন লাইন তৈরির ট্যাগ কোনটি?",["<p>","<br>","<hr>","<b>"],1],
+["অনুভূমিক রেখা তৈরির ট্যাগ কোনটি?",["<br>","<hr>","<line>","<p>"],1],
+["লেখা মোটা করতে কোন ট্যাগ?",["<i>","<b>","<u>","<s>"],1],
+["লেখা বাঁকা করতে কোন ট্যাগ?",["<b>","<i>","<u>","<p>"],1],
+["লেখার নিচে দাগ দিতে কোন ট্যাগ?",["<b>","<i>","<u>","<s>"],2],
+["লেখা মাঝখানে আনতে কোন ট্যাগ?",["<center>","<middle>","<align>","<mid>"],0],
+["ছবি যোগ করতে কোন ট্যাগ?",["<a>","<img>","<pic>","<image>"],1],
+["<img> ট্যাগে ছবির ঠিকানা কোন অ্যাট্রিবিউটে থাকে?",["href","src","alt","link"],1],
+["<img> ট্যাগে alt এর কাজ কী?",["ছবি না আসলে লেখা দেখানো","ছবি বড় করা","ছবি রঙিন করা","ছবি লিংক করা"],0],
+["লিংক তৈরি করতে কোন ট্যাগ?",["<link>","<a>","<href>","<ul>"],1],
+["<a> ট্যাগে লিংক কোন অ্যাট্রিবিউটে থাকে?",["src","href","alt","link"],1],
+["<a href=\"https://google.com\">Google</a> এখানে কী দেখা যাবে?",["https://google.com","Google","href","a"],1],
+["টেবিল তৈরির ট্যাগ কোনটি?",["<tab>","<table>","<tr>","<td>"],1],
+["টেবিলে সারি তৈরির ট্যাগ কোনটি?", ["<td>", "<tr>", "<th>", "<table>"], 1],
+["টেবিলে কলাম তৈরির ট্যাগ কোনটি?", ["<tr>", "<td>", "<table>", "<th>"], 1],
+["টেবিলের হেডিং সেল কোনটি?", ["<td>", "<th>", "<tr>", "<head>"], 1],
+["টেবিলের বর্ডার দিতে কোন অ্যাট্রিবিউট?", ["border", "line", "box", "frame"], 0],
+["cellpadding এর কাজ কী?", ["সেলের ভেতরের ফাঁকা জায়গা", "দুই সেলের মাঝের ফাঁকা", "টেবিলের বাইরের ফাঁকা", "লেখার ফাঁকা"], 0],
+["cellspacing এর কাজ কী?", ["সেলের ভেতরের ফাঁকা", "দুই সেলের মাঝের ফাঁকা", "টেবিলের রঙ", "লেখার সাইজ"], 1],
+["Ordered List এর ট্যাগ কোনটি?", ["<ol>", "<ul>", "<li>", "<dl>"], 0],
+["Unordered List এর ট্যাগ কোনটি?", ["<ol>", "<ul>", "<li>", "<dl>"], 1],
+["লিস্ট আইটেমের ট্যাগ কোনটি?", ["<ol>", "<ul>", "<li>", "<list>"], 2],
+["<ol type=\"A\"> দিলে লিস্ট কেমন হবে?", ["1,2,3", "A,B,C", "i,ii,iii", "a,b,c"], 1],
+["<ol type=\"i\"> দিলে লিস্ট কেমন হবে?", ["1,2,3", "A,B,C", "i,ii,iii", "a,b,c"], 2],
+["ফর্ম তৈরির ট্যাগ কোনটি?", ["<form>", "<input>", "<table>", "<select>"], 0],
+["টেক্সট বক্স তৈরির ট্যাগ কোনটি?", ["<form>", "<input type=\"text\">", "<button>", "<textarea>"], 1],
+["পাসওয়ার্ড বক্স তৈরিতে কোন type?", ["text", "password", "radio", "checkbox"], 1],
+["একসাথে একটা অপশন বাছতে কোনটি?", ["checkbox", "radio", "text", "button"], 1],
+["একসাথে অনেকগুলো অপশন বাছতে কোনটি?", ["radio", "checkbox", "text", "password"], 1],
+["ড্রপডাউন লিস্ট তৈরিতে কোন ট্যাগ?", ["<input>", "<select>", "<option>", "খ ও গ উভয়ই"], 3],
+["বড় লেখা লেখার বক্স কোনটি?", ["<input>", "<textarea>", "<select>", "<form>"], 1],
+["ফর্ম জমা দেওয়ার বাটন কোনটি?", ["<input type=\"submit\">", "<input type=\"button\">", "<input type=\"reset\">", "<input type=\"text\">"], 0],
+["ফর্ম মুছে ফেলার বাটন কোনটি?", ["submit", "reset", "button", "checkbox"], 1],
+["HTML এ কমেন্ট লেখার নিয়ম কোনটি?", ["// কমেন্ট", "<!-- কমেন্ট -->", "/* কমেন্ট */", "# কমেন্ট"], 1],
+["HTML কেস সেনসিটিভ?", ["হ্যাঁ", "না", "মাঝে মাঝে", "শুধু বড় হাতের"], 1],
+["<font> ট্যাগের কাজ কী?", ["লেখার রঙ, সাইজ বদলানো", "ছবি দেওয়া", "লিংক দেওয়া", "টেবিল বানানো"], 0],
+["<font color=\"red\"> এখানে color কী?", ["ট্যাগ", "অ্যাট্রিবিউট", "ভ্যালু", "এলিমেন্ট"], 1],
+["<font color=\"red\"> এখানে red কী?", ["ট্যাগ", "অ্যাট্রিবিউট", "ভ্যালু", "এলিমেন্ট"], 2],
+["ব্যাকগ্রাউন্ড কালার দিতে কোন অ্যাট্রিবিউট?", ["color", "bgcolor", "background", "bg"], 1],
+["লেখার রঙ দিতে কোন অ্যাট্রিবিউট?", ["bgcolor", "text", "color", "font"], 2],
+["URL এর পূর্ণরূপ কী?", ["Uniform Resource Locator", "Universal Resource Locator", "Uniform Research Locator", "Unique Resource Locator"], 0],
+["ওয়েবপেজ দেখার সফটওয়্যারকে কী বলে?", ["সার্চ ইঞ্জিন", "ব্রাউজার", "সার্ভার", "এডিটর"], 1],
+["ওয়েবপেজ আর ওয়েবসাইট কি এক?", ["হ্যাঁ", "না", "মাঝে মাঝে", "একই"], 1],
+["<html> ট্যাগকে কী ট্যাগ বলে?", ["রুট ট্যাগ", "হেড ট্যাগ", "বডি ট্যাগ", "এম্পটি ট্যাগ"], 0],
+["<b>...</b> কে কী বলে?", ["এলিমেন্ট", "ট্যাগ", "অ্যাট্রিবিউট", "ভ্যালু"], 0],
+["<strong> ট্যাগের কাজ কী?", ["লেখা মোটা ও গুরুত্বপূর্ণ বোঝানো", "লেখা বাঁকা করা", "লেখা ছোট করা", "লেখা মুছে ফেলা"], 0],
+["<em> ট্যাগের কাজ কী?", ["লেখা বাঁকা ও গুরুত্ব বোঝানো", "লেখা মোটা করা", "লেখা নিচে দাগ দেওয়া", "লেখা বড় করা"], 0],
+["<sub> ট্যাগের কাজ কী?", ["লেখা নিচে ছোট করে লেখা, যেমন H₂O", "লেখা উপরে লেখা", "লেখা মোটা করা", "লেখা বাঁকা করা"], 0],
+["<sup> ট্যাগের কাজ কী?", ["লেখা উপরে ছোট করে লেখা, যেমন x²", "লেখা নিচে লেখা", "লেখা মোটা করা", "লেখা বাঁকা করা"], 0],
+["<pre> ট্যাগের কাজ কী?", ["যেমন লেখা তেমন দেখানো", "লেখা মোটা করা", "লেখা বাঁকা করা", "লেখা মুছে ফেলা"], 0],
+["<hr width=\"50%\"> এখানে width কী?", ["ট্যাগ", "অ্যাট্রিবিউট", "ভ্যালু", "এলিমেন্ট"], 1],
+["<img width=\"200\" height=\"100\"> এখানে width এর ভ্যালু কত?", ["200", "100", "img", "width"], 0],
+["<marquee> ট্যাগের কাজ কী?", ["লেখা চলমান করা", "লেখা মোটা করা", "লেখা বাঁকা করা", "লেখা থামানো"], 0],
+["HTML এর সর্বশেষ ভার্সন কোনটি?", ["HTML 3", "HTML 4", "HTML 5", "HTML 6"], 2],
+["HTML5 এ কোন ট্যাগ বাদ দেওয়া হয়েছে?", ["<font>", "<b>", "<p>", "<img>"], 0],
+["HTML5 এ ভিডিও দেখাতে কোন ট্যাগ?", ["<video>", "<movie>", "<media>", "<img>"], 0],
+["HTML5 এ অডিও শুনতে কোন ট্যাগ?", ["<sound>", "<audio>", "<music>", "<video>"], 1],
+["<table> এর ভেতরে ক্যাপশন দিতে কোন ট্যাগ?", ["<caption>", "<title>", "<head>", "<cap>"], 0],
+["দুইটা সেল এক করতে কোন অ্যাট্রিবিউট?", ["colspan", "rowspan", "span", "merge"], 0],
+["দুইটা সারি এক করতে কোন অ্যাট্রিবিউট?", ["colspan", "rowspan", "span", "merge"], 1],
+["<a target=\"_blank\"> এর কাজ কী?", ["নতুন ট্যাবে খুলবে", "একই ট্যাবে খুলবে", "লিংক বন্ধ হবে", "লিংক মুছবে"], 0],
+["<body text=\"blue\"> এখানে text এর কাজ কী?", ["লেখার রঙ নীল করা", "ব্যাকগ্রাউন্ড নীল করা", "লিংকের রঙ করা", "টেবিলের রঙ করা"], 0],
+["<body link=\"red\"> এখানে link এর কাজ কী?", ["লিংকের রঙ লাল করা", "লেখার রঙ লাল করা", "ব্যাকগ্রাউন্ড লাল করা", "টেবিলের রঙ করা"], 0],
+["<ol start=\"5\"> দিলে লিস্ট কোথা থেকে শুরু হবে?", ["১ থেকে", "৫ থেকে", "০ থেকে", "A থেকে"], 1],
+["<ul type=\"square\"> দিলে বুলেট কেমন হবে?", ["গোল", "চারকোণা", "সংখ্যা", "কিছুই না"], 1],
+["<ul type=\"circle\"> দিলে বুলেট কেমন হবে?", ["ভরাট গোল", "ফাঁকা গোল", "চারকোণা", "সংখ্যা"], 1],
+["<input type=\"checkbox\" checked> এখানে checked এর কাজ কী?", ["আগে থেকেই টিক দেওয়া থাকবে", "টিক দেওয়া যাবে না", "বক্স লুকিয়ে যাবে", "বক্স বড় হবে"], 0],
+["HTML এ ফাঁকা জায়গা দিতে কোনটি ব্যবহার করা হয়?", ["&nbsp;", "&copy;", "&lt;", "&gt;"], 0],
+["< চিহ্ন দেখাতে কোনটি ব্যবহার করা হয়?", ["&nbsp;", "&lt;", "&gt;", "&amp;"], 1],
+["> চিহ্ন দেখাতে কোনটি ব্যবহার করা হয়?", ["&lt;", "&gt;", "&nbsp;", "&copy;"], 1],
+["& চিহ্ন দেখাতে কোনটি ব্যবহার করা হয়?", ["&amp;", "&lt;", "&gt;", "&nbsp;"], 0],
+["© চিহ্ন দেখাতে কোনটি ব্যবহার করা হয়?", ["&copy;", "&reg;", "&nbsp;", "&amp;"], 0],
+["HTML কোড লেখার সফটওয়্যারকে কী বলে?", ["ব্রাউজার", "এডিটর", "সার্ভার", "সার্চ ইঞ্জিন"], 1],
+["Notepad এ লেখা HTML ফাইল সেভ করতে কোন এক্সটেনশন লাগে?", [".txt", ".html", ".doc", ".jpg"], 1],
+["<h1 align=\"center\"> এখানে align এর কাজ কী?", ["লেখা মাঝখানে আনা", "লেখা মোটা করা", "লেখা বাঁকা করা", "লেখা রঙিন করা"], 0],
+["<p align=\"right\"> দিলে লেখা কোথায় যাবে?", ["বামে", "ডানে", "মাঝখানে", "উপরে"], 1],
+["CSS এর পূর্ণরূপ কী?", ["Cascading Style Sheets", "Computer Style Sheets", "Cascading System Sheets", "Common Style Sheets"], 0],
+["CSS কেন ব্যবহার করা হয়?", ["ওয়েবপেজ সুন্দর করতে", "ওয়েবপেজ মুছতে", "ছবি তুলতে", "লিংক মুছতে"], 0],
+["<div> ট্যাগের কাজ কী?", ["একটা অংশ বা ব্লক বানানো", "লেখা মোটা করা", "ছবি দেওয়া", "লিংক দেওয়া"], 0],
+["<span> ট্যাগের কাজ কী?", ["লেখার ছোট অংশকে আলাদা করা", "টেবিল বানানো", "ফর্ম বানানো", "ছবি দেওয়া"], 0],
+["<br> ট্যাগের ক্লোজিং ট্যাগ আছে?", ["হ্যাঁ", "না", "মাঝে মাঝে", "শুধু HTML5 এ"], 1],
+["ওয়েবপেজ তৈরিতে প্রথমে কোন ট্যাগ লিখতে হয়?", ["<head>", "<html>", "<body>", "<title>"], 1],
+["HTML শিখতে কোনটা আগে দরকার?", ["ট্যাগ আর অ্যাট্রিবিউট বোঝা", "প্রোগ্রামিং শেখা", "ফটোশপ শেখা", "ভিডিও এডিটিং শেখা"], 0],
+["HTML এর পূর্ণরূপ কোনটি?", ["Hyper Text Markup Language", "High Text Markup Language", "Hyper Text Makeup Language", "Hyper Transfer Markup Language"], 0],
+["HTML আবিষ্কার করেন কে?", ["বিল গেটস", "টিম বার্নার্স লি", "মার্ক জুকারবার্গ", "চার্লস ব্যাবেজ"], 1],
+["HTML ডকুমেন্টের এক্সটেনশন কোনটি?", [".doc", ".html", ".exe", ".txt"], 1],
+["কোনটি এম্পটি ট্যাগ?", ["<b>", "<i>", "<br>", "<p>"], 2],
+["সবচেয়ে বড় হেডিং ট্যাগ কোনটি?", ["<h6>", "<h1>", "<h3>", "<h2>"], 1],
+["ছবি যোগ করতে কোন ট্যাগ ব্যবহার করা হয়?", ["<a>", "<img>", "<pic>", "<image>"], 1],
+["লিংক তৈরি করতে কোন ট্যাগ ব্যবহার করা হয়?", ["<link>", "<a>", "<href>", "<ul>"], 1],
+["<a> ট্যাগের কোন অ্যাট্রিবিউট দিয়ে লিংক দেওয়া হয়?", ["src", "href", "link", "alt"], 1],
+["টেবিলে সারি তৈরি করতে কোন ট্যাগ ব্যবহার করা হয়?", ["<td>", "<tr>", "<th>", "<table>"], 1],
+["টেবিলে কলাম তৈরি করতে কোন ট্যাগ ব্যবহার করা হয়?", ["<tr>", "<td>", "<th>", "খ ও গ উভয়ই"], 3],
+["Unordered List এর ট্যাগ কোনটি?", ["<ol>", "<ul>", "<li>", "<dl>"], 1],
+["Ordered List এর ট্যাগ কোনটি?", ["<ol>", "<ul>", "<li>", "<dl>"], 0],
+["লিস্ট আইটেমের ট্যাগ কোনটি?", ["<ol>", "<ul>", "<li>", "<list>"], 2],
+["HTML এ কমেন্ট লেখার নিয়ম কোনটি?", ["// কমেন্ট", "<!-- কমেন্ট -->", "/* কমেন্ট */", "# কমেন্ট"], 1],
+["HTML কোন ধরনের ভাষা?", ["প্রোগ্রামিং ভাষা", "মার্কআপ ভাষা", "মেশিন ভাষা", "অ্যাসেম্বলি ভাষা"], 1],
+["ওয়েবপেজের টাইটেল কোন ট্যাগের ভেতরে থাকে?", ["<body>", "<head>", "<title>", "<html>"], 2],
+["<body bgcolor=\"red\"> এখানে bgcolor কী?", ["ট্যাগ", "অ্যাট্রিবিউট", "ভ্যালু", "এলিমেন্ট"], 1],
+["নতুন প্যারাগ্রাফ তৈরি করতে কোন ট্যাগ ব্যবহার করা হয়?", ["<br>", "<p>", "<hr>", "<pre>"], 1],
+["অনুভূমিক রেখা তৈরি করতে কোন ট্যাগ ব্যবহার করা হয়?", ["<br>", "<hr>", "<line>", "<p>"], 1],
+["ফর্ম তৈরির ট্যাগ কোনটি?", ["<form>", "<input>", "<table>", "<select>"], 0],
+["টেক্সট বক্স তৈরি করতে কোন ট্যাগ ব্যবহার করা হয়?", ["<form>", "<input type=\"text\">", "<button>", "<textarea>"], 1],
+["ড্রপডাউন লিস্ট তৈরি করতে কোন ট্যাগ লাগে?", ["<input>", "<select>", "<option>", "খ ও গ উভয়ই"], 3],
+["HTML এ কয়টি হেডিং ট্যাগ আছে?", ["৪টি", "৫টি", "৬টি", "৭টি"], 2],
+["<b> ট্যাগের কাজ কী?", ["লেখা বাঁকা করা", "লেখা মোটা করা", "লেখা নিচে দাগ দেওয়া", "লেখা ছোট করা"], 1],
+["<i> ট্যাগের কাজ কী?", ["লেখা মোটা করা", "লেখা বাঁকা / ইটালিক করা", "লেখা আন্ডারলাইন করা", "লেখা মাঝখানে আনা"], 1],
+["<u> ট্যাগের কাজ কী?", ["লেখার নিচে দাগ দেওয়া", "লেখা মোটা করা", "লেখা বাঁকা করা", "লেখা রঙিন করা"], 0],
+["URL এর পূর্ণরূপ কী?", ["Uniform Resource Locator", "Universal Resource Locator", "Uniform Research Locator", "Unique Resource Locator"], 0],
+["ওয়েবপেজ দেখার সফটওয়্যারকে কী বলে?", ["সার্চ ইঞ্জিন", "ব্রাউজার", "সার্ভার", "এডিটর"], 1],
+["<html> ট্যাগের ক্লোজিং ট্যাগ কোনটি?", ["<html/>", "</html>", "<html>", "<end html>"], 1],
+["HTML ফাইলের প্রথম ট্যাগ কোনটি?", ["<head>", "<body>", "<html>", "<title>"], 2]
+];
+/* সংক্ষিপ্ত প্রশ্ন = [প্রশ্ন, উত্তর] */
+var S=[
+["HTML এর পূর্ণরূপ কী?","Hyper Text Markup Language"],
+["HTML কে আবিষ্কার করেন?","টিম বার্নার্স লি"],
+["ওয়েবপেজ তৈরিতে কোন ভাষা ব্যবহার করা হয়?","HTML"],
+["ট্যাগ কাকে বলে?","< > চিহ্নের ভেতরে লেখা নির্দেশকে ট্যাগ বলে। যেমন: <html>"],
+["কন্টেইনার ট্যাগ কাকে বলে?","যে ট্যাগের শুরু এবং শেষ আছে। যেমন: <b>...</b>"],
+["এম্পটি ট্যাগ কাকে বলে?","যে ট্যাগের শেষ ট্যাগ নেই। যেমন: <br>, <img>, <hr>"],
+["অ্যাট্রিবিউট কী?","ট্যাগের ভেতরে যে অতিরিক্ত তথ্য দেওয়া হয়। যেমন: <img src=\"pic.jpg\"> এখানে src হলো অ্যাট্রিবিউট।"],
+["HTML এর বেসিক স্ট্রাকচার লেখো।","<html>\n<head>\n<title>...</title>\n</head>\n<body>\n...\n</body>\n</html>"],
+["<head> ট্যাগের কাজ কী?","ওয়েবপেজের শিরোনাম ও অন্যান্য তথ্য রাখা হয়।"],
+["<body> ট্যাগের কাজ কী?","ওয়েবপেজে যা দেখা যায় সব <body> এর ভেতরে থাকে।"],
+["হাইপারলিংক তৈরি করতে কোন ট্যাগ ব্যবহার করা হয়?","<a> ট্যাগ"],
+["ছবি যোগ করতে কোন ট্যাগ ব্যবহার করা হয়?","<img src=\"...\">"],
+["টেবিল তৈরি করতে কোন ট্যাগ ব্যবহার করা হয়?","<table>, <tr>, <td>"],
+["<ol> এবং <ul> এর মধ্যে পার্থক্য কী?","<ol> = নাম্বার দিয়ে লিস্ট, <ul> = বুলেট / চিহ্ন দিয়ে লিস্ট"],
+["ফর্ম তৈরি করতে কোন ট্যাগ লাগে?","<form>"],
+["হেডিং ট্যাগ কয়টি? কী কী?","৬টি। <h1> থেকে <h6> পর্যন্ত। <h1> সবচেয়ে বড়।"],
+["<br> ট্যাগের কাজ কী?","নতুন লাইন তৈরি করা।"],
+["ওয়েবপেজের ব্যাকগ্রাউন্ড কালার দিতে কোন অ্যাট্রিবিউট ব্যবহার করা হয়?","bgcolor"],
+["HTML এ কমেন্ট কিভাবে লেখে?","<!-- এখানে কমেন্ট -->"],
+["URL এর পূর্ণরূপ কী?","Uniform Resource Locator"]
+];
+/* অনুধাবনমূলক = [প্রশ্ন, উত্তর] */
+var U=[
+["HTML কে প্রোগ্রামিং ভাষা বলা হয় না কেন? ব্যাখ্যা করো।","কারণ HTML দিয়ে কোনো হিসাব-নিকাশ, লজিক বা শর্ত যাচাই করা যায় না। এটা শুধু ওয়েবপেজের লেখা, ছবি, টেবিল কেমন দেখাবে সেটা সাজিয়ে দেয়। তাই HTML একটি মার্কআপ ভাষা, প্রোগ্রামিং ভাষা নয়।"],
+["<html> ট্যাগকে রুট ট্যাগ বলা হয় কেন?","কারণ HTML ডকুমেন্টের সবকিছু এই ট্যাগের ভেতরে থাকে। এটা দিয়ে ডকুমেন্ট শুরু হয় আর এটা দিয়ে শেষ হয়। তাই একে রুট বা মূল ট্যাগ বলে।"],
+["\"ওয়েবপেজ তৈরিতে <head> ট্যাগ অদৃশ্য কিন্তু গুরুত্বপূর্ণ\" - ব্যাখ্যা করো।","<head> এর ভেতরের লেখা ব্রাউজারে দেখা যায় না। কিন্তু এখানে পেজের টাইটেল, ভাষা, স্টাইল থাকে। টাইটেল ছাড়া ব্রাউজারের ট্যাবে পেজের নাম দেখা যাবে না। তাই অদৃশ্য হলেও গুরুত্বপূর্ণ।"],
+["<b> এবং <strong> ট্যাগের মধ্যে পার্থক্য কী?","দুটোই লেখাকে মোটা করে। কিন্তু <b> শুধু দেখতে মোটা করে, আর <strong> বোঝায় লেখাটা গুরুত্বপূর্ণ। গুগল বা স্ক্রিন রিডার <strong> কে গুরুত্বপূর্ণ হিসেবে পড়ে।"],
+["এম্পটি ট্যাগে কেন ক্লোজিং ট্যাগ লাগে না?","কারণ এম্পটি ট্যাগ কোনো লেখাকে ধরে রাখে না, নিজেই একটা কাজ করে। যেমন <br> শুধু লাইন ভাঙে, <img> শুধু ছবি দেখায়। তাই এদের শেষ ট্যাগের দরকার হয় না।"],
+["হাইপারলিংক বলতে কী বোঝো?","এক পেজ থেকে অন্য পেজে যাওয়ার ব্যবস্থাকে হাইপারলিংক বলে। <a href=\"...\"> ট্যাগ দিয়ে এটা করা হয়। এতে ক্লিক করলেই অন্য পেজ খুলে যায়।"],
+["<img> ট্যাগে alt অ্যাট্রিবিউট কেন ব্যবহার করা হয়?","ছবি না আসলে বা ইন্টারনেট স্লো থাকলে alt এর লেখাটা দেখা যায়। এতে বোঝা যায় এখানে কী ছবি ছিল। অন্ধ ব্যক্তিদের স্ক্রিন রিডারও এই লেখাটা পড়ে শোনায়।"],
+["<table> এ cellpadding ও cellspacing এর পার্থক্য লেখো।","cellpadding হলো সেলের ভেতরের লেখা আর সেলের বর্ডারের মাঝের ফাঁকা জায়গা। আর cellspacing হলো দুইটা সেলের মাঝের ফাঁকা জায়গা।"],
+["ওয়েবসাইট ও ওয়েবপেজ এক নয় - ব্যাখ্যা করো।","একটা ওয়েবপেজ হলো একটা মাত্র পৃষ্ঠা। আর অনেকগুলো ওয়েবপেজ মিলে একটা ওয়েবসাইট হয়। যেমন - একটা বইয়ের একটা পাতা হলো ওয়েবপেজ, আর পুরো বইটা হলো ওয়েবসাইট।"],
+["HTML এ <font> ট্যাগের পরিবর্তে CSS ব্যবহার করা ভালো কেন?","কারণ <font> দিয়ে বারবার প্রতিটা লেখার রঙ, সাইজ বদলাতে হয়। CSS দিয়ে একবার লিখলেই পুরো ওয়েবসাইটের সব পেজের ডিজাইন বদলে যায়। এতে সময় বাঁচে, কোড ছোট হয়।"],
+["<ol type=\"A\"> বলতে কী বোঝায়?","এতে লিস্টটা A, B, C দিয়ে সাজবে। type=\"1\" দিলে 1,2,3 দিয়ে, type=\"i\" দিলে i, ii, iii দিয়ে সাজবে।"],
+["\"HTML কেস সেনসিটিভ নয়\" - ব্যাখ্যা করো।","HTML এ বড় হাতের <HTML> আর ছোট হাতের <html> একই কাজ করে। ব্রাউজার দুটোকেই একভাবে বোঝে। তাই HTML কেস সেনসিটিভ নয়।"],
+["ফর্মে radio ও checkbox এর মধ্যে পার্থক্য কী?","radio দিয়ে অনেকগুলো অপশন থেকে মাত্র একটা বেছে নেওয়া যায়, যেমন - ছেলে/মেয়ে। আর checkbox দিয়ে একসাথে অনেকগুলো বেছে নেওয়া যায়, যেমন - বাংলা, ইংরেজি, ICT।"]
+];
+
+/* ===== ইঞ্জিন ===== */
+var T=[["m","MCQ",M],["s","সংক্ষিপ্ত",S],["u","অনুধাবনমূলক",U]];
+var K=["ক","খ","গ","ঘ"],tab=0,pos=[0,0,0],pick={},shown={};
+function bn(n){return String(n).replace(/\d/g,function(d){return "০১২৩৪৫৬৭৮৯"[d]})}
+function esc(s){return s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;")}
+function el(i){return document.getElementById(i)}
+function size(){return T[tab][2].length+(tab===0?1:0)}
+function wrong(){var w=[];M.forEach(function(q,i){if(pick[i]!==undefined&&pick[i]!==q[2])w.push(bn(i+1))});return w}
+function score(){var c=0;M.forEach(function(q,i){if(pick[i]===q[2])c++});return c}
+function render(){
+  var d=T[tab][2],i=pos[tab],n=size(),h="";
+  if(tab===0&&i===d.length){
+    var sc=score(),ak=Object.keys(pick).length,p=ak?Math.round(sc/d.length*100):0;
+    h='<div class="card score"><div class="tag">ফলাফল</div><big>'+bn(sc)+'/'+bn(d.length)+'</big><p>'+(ak<d.length?'উত্তর দিয়েছ '+bn(ak)+'টা। বাকিগুলো আগের স্লাইডে গিয়ে দাও।':'সঠিক '+bn(p)+'% — '+(p>=80?'দারুণ! 🎉':p>=50?'ভালো, আরেকবার চেষ্টা করো 💪':'আবার পড়ে চেষ্টা করো 📚'))+'</p>'+(wrong().length?'<p style="margin-top:10px;font-size:15px;color:var(--bad)">ভুল হয়েছে, প্রশ্ন নম্বর: '+wrong().join(", ")+'</p>':'')+'<br><button class="rv" id="rs">↺ আবার শুরু করো</button></div>';
+  }else if(tab===0){
+    var q=d[i],a=pick[i];
+    h='<div class="card"><div class="tag">MCQ · প্রশ্ন '+bn(i+1)+'</div><h2>'+esc(q[0])+'</h2><div class="opts">'+q[1].map(function(o,k){
+      var c=a===undefined?"":(k===q[2]?" ok":(k===a?" bad":""));
+      return '<button class="opt'+c+'" data-k="'+k+'"'+(a===undefined?"":" disabled")+'><b>'+K[k]+'</b><span>'+esc(o)+'</span></button>'}).join("")+'</div>'+
+      (a===undefined?"":'<div class="fb" style="color:var(--'+(a===q[2]?'ok':'bad')+')">'+(a===q[2]?'✓ সঠিক!':'✗ ভুল — সঠিক উত্তর: '+K[q[2]]+') '+esc(q[1][q[2]]))+'</div>')+'</div>';
+  }else{
+    var key=tab+"-"+i,on=shown[key];
+    h='<div class="card"><div class="tag">'+T[tab][1]+' · প্রশ্ন '+bn(i+1)+'</div><h2>'+esc(d[i][0])+'</h2>'+
+      (on?'<div class="ans">'+esc(d[i][1])+'</div>':'<button class="rv" id="rv">উত্তর দেখো</button>')+'</div>';
+  }
+  el("v").innerHTML=h;
+  el("ct").textContent=bn(i+1)+" / "+bn(n);  el("jumpNo").max=n;el("jumpNo").placeholder="১–"+bn(n);el("jumpNo").setAttribute("aria-label","যে প্রশ্ন নম্বরে যেতে চান");
+  el("pr").style.width=((i+1)/n*100)+"%";
+  el("pv").disabled=i===0;el("nx").disabled=i===n-1;
+  el("tabs").innerHTML=T.map(function(t,k){return '<button data-t="'+k+'" class="'+(k===tab?"on":"")+'">'+t[1]+'</button>'}).join("");
+  window.scrollTo(0,0);
+}
+function go(s){var n=pos[tab]+s;if(n>=0&&n<size()){pos[tab]=n;render()}}
+document.addEventListener("click",function(e){
+  var t=e.target.closest("button");if(!t)return;
+  if(t.dataset.k!==undefined){pick[pos[0]]=+t.dataset.k;render()}
+  else if(t.dataset.t!==undefined){tab=+t.dataset.t;render()}
+  else if(t.id==="rv"){shown[tab+"-"+pos[tab]]=1;render()}
+  else if(t.id==="rs"){pick={};pos[0]=0;render()}
+  else if(t.id==="pv")go(-1);
+  else if(t.id==="nx")go(1);
+});
+document.addEventListener("keydown",function(e){if(e.key==="ArrowLeft")go(-1);if(e.key==="ArrowRight")go(1)});
+var x0=null;
+document.addEventListener("touchstart",function(e){x0=e.touches[0].clientX},{passive:true});
+document.addEventListener("touchend",function(e){if(x0===null)return;var dx=e.changedTouches[0].clientX-x0;x0=null;if(Math.abs(dx)>70)go(dx<0?1:-1)},{passive:true});
+function jumpToNumber(){
+  var raw=el("jumpNo").value;
+  var v=parseInt(String(raw).replace(/[০-৯]/g,function(d){return "০১২৩৪৫৬৭৮৯".indexOf(d)}),10);
+  if(Number.isInteger(v)&&v>=1&&v<=size()){pos[tab]=v-1;render();el("jumpNo").value="";}
+  else{el("jumpNo").focus();el("jumpNo").setCustomValidity("১ থেকে "+size()+" এর মধ্যে প্রশ্ন নম্বর দিন।");el("jumpNo").reportValidity();el("jumpNo").setCustomValidity("");}
+}
+el("jumpBtn").onclick=jumpToNumber;
+el("jumpNo").addEventListener("keydown",function(e){if(e.key==="Enter")jumpToNumber()});
+el("ct").onclick=function(){el("jumpNo").focus()};
+render();
+</script>
+</body>
+</html>
